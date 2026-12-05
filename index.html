@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yu Qian | Personal Portfolio - CSI205TC</title>
+    <style>
+        :root {
+            --primary: #2563eb;
+            --dark: #0f172a;
+            --light: #f8fafc;
+            --gray: #64748b;
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        body { background-color: var(--light); color: var(--dark); line-height: 1.6; }
+        header { background: linear-gradient(135deg, #1e3a8a, #2563eb); color: white; padding: 4rem 2rem; text-align: center; }
+        header h1 { font-size: 2.5rem; margin-bottom: 0.5rem; }
+        header p { font-size: 1.1rem; opacity: 0.9; }
+        .container { max-width: 850px; margin: 2rem auto; padding: 0 1.5rem; }
+        .card { background: white; border-radius: 12px; padding: 2rem; margin-bottom: 1.5rem; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.08); }
+        h2 { color: var(--primary); margin-bottom: 1rem; border-bottom: 2px solid #e2e8f0; padding-bottom: 0.4rem; }
+        .tag { display: inline-block; background: #dbeafe; color: #1e40af; padding: 0.25rem 0.75rem; border-radius: 999px; font-size: 0.85rem; margin: 0.25rem; font-weight: 600; }
+        footer { text-align: center; padding: 2rem; color: var(--gray); font-size: 0.9rem; }
+        #clock { font-weight: bold; color: var(--primary); }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Yu Qian (2469252)</h1>
+        <p>BSc Computer Science / AI Student | Xi'an Jiaotong-Liverpool University (XJTLU)</p>
+    </header>
+
+    <div class="container">
+        <div class="card">
+            <h2>About Me</h2>
+            <p>Welcome to my personal webpage hosted on <strong>GitHub Pages</strong>. I am currently studying <em>CSI205TC Networking and Distributed Computing</em> at XJTLU, exploring transport protocols, distributed systems, MapReduce, and Apache Spark.</p>
+            <p style="margin-top: 0.8rem;">Current Local Time: <span id="clock">Loading...</span></p>
+        </div>
+
+        <div class="card">
+            <h2>Technical Skills & Coursework</h2>
+            <div>
+                <span class="tag">Python Socket Programming</span>
+                <span class="tag">TCP / UDP & Wireshark</span>
+                <span class="tag">Hadoop MapReduce</span>
+                <span class="tag">Apache Spark & MLlib</span>
+                <span class="tag">Linux & Networking</span>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2>CSI205TC Network Analysis Target</h2>
+            <p>This static web application serves as the live deployment endpoint for Question 2 of the CSI205TC coursework, used to evaluate DNS resolution, ICMP latency, routing hops, and HTTPS packet encapsulation.</p>
+        </div>
+    </div>
+
+    <footer>
+        © 2026 Yu Qian | Deployed via GitHub Pages (github.io)
+    </footer>
+
+    <script>
+        function updateClock() {
+            document.getElementById('clock').textContent = new Date().toLocaleString();
+        }
+        setInterval(updateClock, 1000);
+        updateClock();
+    </script>
+</body>
+</html>
